@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Gaby 👋
 
-<!--
-**gaby1111-rb/gaby1111-rb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tech Support | 🌐 Networking | ☁️ Cloud | 🤖 AI | 🔑Cybersecurity
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+I’m a tech support professional passionate about solving problems and helping people.
+
+I enjoy working with:
+- Troubleshooting systems
+- Networking (IP, DNS, DHCP, TCP/IP, VLANs) 
+- Cloud (AWS / Azure)  
+- Cybersecurity 
+- IT Infrastructure & Systems Support  
+- Scripting & Automation  
+
+I believe technology is about making life easier — and I love being part of that process.
+
+---
