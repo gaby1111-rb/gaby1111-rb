@@ -16,6 +16,6 @@ I enjoy working with:
 - IT Infrastructure & Systems Support  
 - Scripting & Automation  
 
-I believe technology is about making life easier — and I love being part of that process.
+I believe technology is about making life easier and I love being part of that process.
 
 ---
